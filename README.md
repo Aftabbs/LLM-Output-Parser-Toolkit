@@ -4,7 +4,7 @@ A robust toolkit for parsing and validating structured outputs from Large Langua
 
 ## Features 
   
-- **Multiple Output Formats**: JSON, XML, YAML, CSV, Markdown tables
+- **Multiple Output Formats**: JSON, XML, YAML, CSV, Markdown tables 
 - **Schema Validation**: Pydantic-based validation with custom rules  
 - **Auto-Retry Logic**: LangGraph-powered state machine for intelligent retries
 - **Error Recovery**: Automatic correction prompts for malformed outputs
