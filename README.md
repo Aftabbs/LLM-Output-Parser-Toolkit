@@ -2,7 +2,7 @@
 
 A robust toolkit for parsing and validating structured outputs from Large Language Models, with automatic retry and error correction. Built with **LangChain**, **LangGraph**, and **Groq API**. 
    
-## Features  
+## Features   
    
 - **Multiple Output Formats**: JSON, XML, YAML, CSV, Markdown tables  
 - **Schema Validation**: Pydantic-based validation with custom rules   
